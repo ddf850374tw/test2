@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>今日祝福</title>
+
+<style>
+body {
+  font-family: "Noto Sans TC", sans-serif;
+  background: #f7f2e8;
+  text-align: center;
+  padding: 30px 20px;
+  color: #655744;
+}
+
+.card {
+  max-width: 450px;
+  margin: auto;
+  background: #fffdf8;
+  padding: 35px 25px;
+  border-radius: 25px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+h1 {
+  color: #a68b60;
+}
+
+#blessing {
+  margin: 35px 0;
+  padding: 25px;
+  background: #f5eee1;
+  border-radius: 18px;
+  font-size: 22px;
+  line-height: 1.8;
+  min-height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  border: none;
+  background: #b69a70;
+  color: white;
+  font-size: 18px;
+  padding: 15px 35px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #987b53;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>✨ 今日祝福 ✨</h1>
+  <p>靜下心，抽一份屬於你的祝福</p>
+
+  <div id="blessing">
+    願你今天遇見美好
+  </div>
+
+  <button onclick="drawBlessing()">
+    抽取祝福
+  </button>
+</div>
+
+<script>
+
+// 祝福語放在這裡
+const blessings = [
+  "言行一致，言如其行，行如其言。",
+  "對別人溫柔時，不知不覺，就能去除自己的習氣與任性。",
+  "如果不想留下任何遺憾，就要珍惜每一個當下，盡最大的心意。",
+  "用一份幸福的感受召喚更多的幸福，這就是邁向世界和平的第一步。",
+  "我充實的人生是能讓自己處於豐盈的心態。"
+];
+
+// 抽籤功能
+function drawBlessing() {
+  const randomIndex = Math.floor(Math.random() * blessings.length);
+
+  document.getElementById("blessing").innerText =
+    blessings[randomIndex];
+}
+
+</script>
+
+</body>
+</html>
